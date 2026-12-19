@@ -60,12 +60,12 @@
           "suspicious": {
             "noFocusedTests": "error",
             "noSkippedTests": "error",
-            "noExportsInTest": "error"
-          },
-          "nursery": {
+            "noExportsInTest": "error",
             "useExpect": "error",
             "noConditionalExpect": "error",
-            "noIdenticalTestTitle": "error",
+            "noIdenticalTestTitle": "error"
+          },
+          "style": {
             "useConsistentTestIt": {
               "level": "error",
               "options": {
