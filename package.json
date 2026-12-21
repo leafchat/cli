@@ -57,7 +57,7 @@
   },
   "devDependencies": {
     "@actions/core": "3.0.1",
-    "@biomejs/biome": "2.6.9",
+    "@biomejs/biome": "2.6.11",
     "@commander-js/extra-typings": "15.1.0",
     "@types/node": "^24",
     "commander": "15.1.0",
